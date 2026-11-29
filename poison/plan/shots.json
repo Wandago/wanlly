@@ -1,0 +1,523 @@
+[
+ {
+  "n": 1,
+  "t0": 0.0,
+  "t1": 1.46,
+  "dur": 1.46,
+  "words": "A king drinks poison,",
+  "framing": "MEDIUM",
+  "set": "tower night",
+  "cast": [
+   "king"
+  ],
+  "acting": "determined, eyes closing",
+  "camera": "push-in",
+  "image_prompt": "Medium shot at night in a stone tower chamber: old King Mithridates stands by an arched window, lifting a small gold cup to his lips with both hands, eyes closing, determined. Moon with soft halo outside, army torches far away. Lit surfaces salmon-pink, shadows violet-blue.",
+  "motion_prompt": "The king lifts the gold cup and drinks it down in one gulp, eyes closed; slow push-in; torches flicker outside."
+ },
+ {
+  "n": 2,
+  "t0": 1.46,
+  "t1": 2.64,
+  "dur": 1.18,
+  "words": "and nothing happens.",
+  "framing": "CU",
+  "set": "tower night",
+  "cast": [
+   "king"
+  ],
+  "acting": "waiting, puzzled blink",
+  "camera": "punch-in",
+  "image_prompt": "Close-up of the king's face after drinking, the empty gold cup at his chin, one eye opening, puzzled and waiting, brows raised; moonlight on his face.",
+  "motion_prompt": "He waits, blinks twice, raises a brow in confusion; punch-in."
+ },
+ {
+  "n": 3,
+  "t0": 2.64,
+  "t1": 5.79,
+  "dur": 3.14,
+  "words": "63 BC. Mithridates, king of Pontus,",
+  "framing": "WIDE",
+  "set": "tower night",
+  "cast": [
+   "king"
+  ],
+  "acting": "alone, brooding",
+  "camera": "drift",
+  "image_prompt": "Wide shot of the palace tower on a Black Sea cliff at night, the king a small silhouette in a lit arched window, a besieging army camp with hundreds of torches below, dark sea with a moon path, pale moon with halo.",
+  "motion_prompt": "Torches flicker in the army camp below, waves roll, clouds drift past the moon; slow drift."
+ },
+ {
+  "n": 4,
+  "t0": 5.79,
+  "t1": 8.15,
+  "dur": 2.37,
+  "words": "has lost everything, and he wants to die.",
+  "framing": "MEDIUM",
+  "set": "tower night",
+  "cast": [
+   "king"
+  ],
+  "acting": "grief, slumped",
+  "camera": "push-in",
+  "image_prompt": "Medium shot of the king slumped on a low red couch in the tower chamber, his white diadem ribbon askew, head low, grief, a broken sword at his feet, oil lamps flickering.",
+  "motion_prompt": "His shoulders drop, he exhales slowly and lowers his head; lamp flames flicker; push-in."
+ },
+ {
+  "n": 5,
+  "t0": 8.15,
+  "t1": 11.64,
+  "dur": 3.49,
+  "words": "His two daughters drink from the same cup.",
+  "framing": "WIDE",
+  "set": "tower night",
+  "cast": [
+   "king",
+   "daughters"
+  ],
+  "acting": "solemn",
+  "camera": "drift",
+  "image_prompt": "Wide shot of the tower chamber: the king sits on the couch while his two young adult daughters in a violet gown and a red gown stand beside him and solemnly lift small gold cups together; oil lamps, moonlight shaft from the window.",
+  "motion_prompt": "The two daughters raise their cups together and drink; the king looks away; slow drift."
+ },
+ {
+  "n": 6,
+  "t0": 11.64,
+  "t1": 12.89,
+  "dur": 1.25,
+  "words": "They fall.",
+  "framing": "INSERT",
+  "set": "tower night",
+  "cast": [],
+  "acting": "-",
+  "camera": "punch-in",
+  "image_prompt": "Insert close-up at floor level: two small gold cups fall and bounce on the mosaic floor, dark red wine splashing, a fold of a violet gown and a red gown sinking softly onto cushions at the edge of frame. Nothing graphic.",
+  "motion_prompt": "The cups drop, bounce and roll, wine splashes; a gown settles softly; punch-in."
+ },
+ {
+  "n": 7,
+  "t0": 12.89,
+  "t1": 13.6,
+  "dur": 0.71,
+  "words": "He doesn't.",
+  "framing": "CU",
+  "set": "tower night",
+  "cast": [
+   "king"
+  ],
+  "acting": "shock",
+  "camera": "punch-in",
+  "image_prompt": "Close-up of the king in shock: big lilac disc eyes with pinprick pupils, jaw dropped wide open through the beard showing teeth and tongue, hands raised, alive and unharmed.",
+  "motion_prompt": "His jaw drops and his eyes go wide, hands fly up; punch-in."
+ },
+ {
+  "n": 8,
+  "t0": 13.6,
+  "t1": 15.95,
+  "dur": 2.35,
+  "words": "To understand why, go back fifty years.",
+  "framing": "INSERT",
+  "set": "throne room",
+  "cast": [],
+  "acting": "-",
+  "camera": "orbit",
+  "image_prompt": "Insert: a large gold hourglass on a marble table in a Hellenistic throne room, the sand flowing UPWARD, swirling ink and golden dust around it, violet drapes behind.",
+  "motion_prompt": "The hourglass spins round and the sand flows upward, golden dust swirls; slow orbit."
+ },
+ {
+  "n": 9,
+  "t0": 15.95,
+  "t1": 18.64,
+  "dur": 2.7,
+  "words": "His father dies at a royal feast, poisoned.",
+  "framing": "WIDE",
+  "set": "feast hall",
+  "cast": [
+   "father"
+  ],
+  "acting": "shock, collapse",
+  "camera": "whip-pan",
+  "image_prompt": "Wide shot of a lavish royal feast in a Hellenistic hall: an old king with a grey beard and gold crown clutches his throat and drops his gold goblet at the head of a long table piled with grapes, bread and roast meats; guests in togas gasp and recoil; a little boy with wild black curly hair watches wide-eyed. Torches, red and violet drapes.",
+  "motion_prompt": "The old king clutches his throat and the goblet falls; guests jump back; the boy stares; whip-pan."
+ },
+ {
+  "n": 10,
+  "t0": 18.64,
+  "t1": 20.38,
+  "dur": 1.74,
+  "words": "People whisper that his own mother was behind it.",
+  "framing": "MEDIUM",
+  "set": "feast hall",
+  "cast": [
+   "queen"
+  ],
+  "acting": "smug, sly",
+  "camera": "push-in",
+  "image_prompt": "Medium shot of the queen mother in a shadowy corner of the feast hall, cold smug smile, tipping a tiny dark vial into a goblet, a courtier whispering behind his hand in the background.",
+  "motion_prompt": "She tips the vial with a smug smile and glances sideways; the courtier whispers; push-in."
+ },
+ {
+  "n": 11,
+  "t0": 20.38,
+  "t1": 21.61,
+  "dur": 1.22,
+  "words": "The boy prince runs.",
+  "framing": "WIDE",
+  "set": "palace gate night",
+  "cast": [
+   "boy"
+  ],
+  "acting": "fear, running",
+  "camera": "pan",
+  "image_prompt": "Wide shot at night: the boy prince with wild black curly hair, in a ragged tunic, runs barefoot out of a huge palace gate into the dark, guards with torches far behind him, his shadow long on the stones.",
+  "motion_prompt": "The boy sprints out of the gate, looking back over his shoulder; torches swing behind; pan."
+ },
+ {
+  "n": 12,
+  "t0": 21.61,
+  "t1": 23.49,
+  "dur": 1.88,
+  "words": "He hides in the wild for years,",
+  "framing": "MEDIUM",
+  "set": "wilderness",
+  "cast": [
+   "boy"
+  ],
+  "acting": "suspicious, hiding",
+  "camera": "drift",
+  "image_prompt": "Medium shot in a wild Anatolian mountain forest by day: the boy prince crouches at the mouth of a cave behind rocks, older and wilder now, a rough spear in hand, a small fire, suspicious eyes scanning.",
+  "motion_prompt": "He crouches lower and scans the trees, the fire smokes, birds wheel overhead; drift."
+ },
+ {
+  "n": 13,
+  "t0": 23.49,
+  "t1": 24.58,
+  "dur": 1.09,
+  "words": "trusting no one.",
+  "framing": "CU",
+  "set": "wilderness",
+  "cast": [
+   "boy"
+  ],
+  "acting": "distrust",
+  "camera": "push-in",
+  "image_prompt": "Close-up of the boy prince's eyes peering through pine branches, narrowed and distrustful, dappled sunlight across his wild curly hair.",
+  "motion_prompt": "His eyes dart left and right, he parts the branches slowly; push-in."
+ },
+ {
+  "n": 14,
+  "t0": 24.58,
+  "t1": 25.91,
+  "dur": 1.33,
+  "words": "And he makes a plan.",
+  "framing": "MEDIUM",
+  "set": "wilderness",
+  "cast": [
+   "boy"
+  ],
+  "acting": "cunning",
+  "camera": "drift",
+  "image_prompt": "Medium shot of the young prince sitting on a rock by his fire at dusk, holding a tiny clay vial up to the light, a cunning smile spreading; a snake coils on the rock beside him.",
+  "motion_prompt": "He turns the little vial in the firelight and a slow cunning smile spreads; the snake tongue flicks; drift."
+ },
+ {
+  "n": 15,
+  "t0": 25.91,
+  "t1": 29.01,
+  "dur": 3.1,
+  "words": "Every day, he swallows a tiny dose of poison.",
+  "framing": "CU",
+  "set": "poison lab",
+  "cast": [
+   "king"
+  ],
+  "acting": "grimace, swallow",
+  "camera": "punch-in",
+  "image_prompt": "Close-up of the bearded king, now grown, swallowing a single dark drop of poison from a tiny gold spoon, grimacing, eyes watering, in a candlelit stone cellar.",
+  "motion_prompt": "He swallows the drop, shudders, grimaces, then steadies himself; punch-in."
+ },
+ {
+  "n": 16,
+  "t0": 29.01,
+  "t1": 30.02,
+  "dur": 1.01,
+  "words": "Snake venom.",
+  "framing": "INSERT",
+  "set": "poison lab",
+  "cast": [],
+  "acting": "-",
+  "camera": "push-in",
+  "image_prompt": "Insert: a hissing snake's fangs over the rim of a small gold cup, a bead of venom dripping into it; violet smoke, warm candlelight, sparkle glint on the gold.",
+  "motion_prompt": "The snake hisses and a drop of venom falls into the cup with a ripple; push-in."
+ },
+ {
+  "n": 17,
+  "t0": 30.02,
+  "t1": 31.0,
+  "dur": 0.98,
+  "words": "Deadly roots.",
+  "framing": "CU",
+  "set": "poison lab",
+  "cast": [
+   "king"
+  ],
+  "acting": "chewing, disgust",
+  "camera": "drift",
+  "image_prompt": "Close-up of the king chewing a gnarled dark root, cheeks bulging, eyes crossed with disgust, beard bristling.",
+  "motion_prompt": "He chews hard, gags, and forces it down with a shudder; drift."
+ },
+ {
+  "n": 18,
+  "t0": 31.0,
+  "t1": 32.18,
+  "dur": 1.18,
+  "words": "Toxic berries.",
+  "framing": "INSERT",
+  "set": "poison lab",
+  "cast": [],
+  "acting": "-",
+  "camera": "push-in",
+  "image_prompt": "Insert: a silver bowl of glossy deadly nightshade berries on a wooden table, the king's large hand with a gold ring reaching in to take one; candlelight, sparkle glints.",
+  "motion_prompt": "The big hand plucks a berry from the bowl; push-in."
+ },
+ {
+  "n": 19,
+  "t0": 32.18,
+  "t1": 35.25,
+  "dur": 3.07,
+  "words": "His doctors brew him an antidote with dozens of ingredients.",
+  "framing": "MEDIUM",
+  "set": "poison lab",
+  "cast": [
+   "doctor",
+   "king"
+  ],
+  "acting": "busy, proud",
+  "camera": "orbit",
+  "image_prompt": "Medium shot in the poison laboratory: the tall thin bald royal doctor with a long grey beard and an apron full of vials stirs a bubbling cauldron of violet smoke while the king watches over his shoulder; shelves of jars, hanging roots, warm light shaft.",
+  "motion_prompt": "The doctor tips in ingredients one after another and stirs; violet smoke billows; the king nods; orbit."
+ },
+ {
+  "n": 20,
+  "t0": 35.25,
+  "t1": 36.63,
+  "dur": 1.38,
+  "words": "He drinks it every morning.",
+  "framing": "CU",
+  "set": "throne room morning",
+  "cast": [
+   "king"
+  ],
+  "acting": "smug",
+  "camera": "push-in",
+  "image_prompt": "Close-up of the king in morning light drinking the antidote from a gold cup, then smacking his lips with a smug satisfied grin.",
+  "motion_prompt": "He drains the cup, smacks his lips, and grins smugly; push-in."
+ },
+ {
+  "n": 21,
+  "t0": 36.63,
+  "t1": 37.61,
+  "dur": 0.97,
+  "words": "It works.",
+  "framing": "WIDE",
+  "set": "feast hall",
+  "cast": [
+   "king",
+   "poisoner"
+  ],
+  "acting": "smug vs shock",
+  "camera": "drift",
+  "image_prompt": "Wide shot of a royal banquet: a sneaky servant poisoner in a hood watches from behind a pillar as the king drinks deeply from his goblet and laughs heartily, perfectly fine; guests feasting.",
+  "motion_prompt": "The king drinks, laughs and raises the goblet for more; the hidden poisoner's jaw drops; drift."
+ },
+ {
+  "n": 22,
+  "t0": 37.61,
+  "t1": 39.13,
+  "dur": 1.53,
+  "words": "Every poisoner fails.",
+  "framing": "CU",
+  "set": "feast hall",
+  "cast": [
+   "poisoner"
+  ],
+  "acting": "shock",
+  "camera": "punch-in",
+  "image_prompt": "Close-up of the hooded poisoner in shock, big lilac disc eyes, jaw dropped, a tiny vial slipping from his fingers.",
+  "motion_prompt": "His eyes bulge and the vial slips from his fingers; punch-in."
+ },
+ {
+  "n": 23,
+  "t0": 39.13,
+  "t1": 41.38,
+  "dur": 2.25,
+  "words": "He grows into Rome's most dangerous enemy.",
+  "framing": "MEDIUM",
+  "set": "throne room",
+  "cast": [
+   "king"
+  ],
+  "acting": "anger, defiant",
+  "camera": "push-in",
+  "image_prompt": "Medium shot of the king standing on his throne steps raising a sword, roaring defiantly, red cloak flaring, a huge map of the Roman world on the wall behind him with Pontus glowing.",
+  "motion_prompt": "He raises the sword and roars, cloak flaring; push-in."
+ },
+ {
+  "n": 24,
+  "t0": 41.38,
+  "t1": 43.31,
+  "dur": 1.93,
+  "words": "He fights three wars against it,",
+  "framing": "WIDE",
+  "set": "battlefield day",
+  "cast": [
+   "king",
+   "general"
+  ],
+  "acting": "battle",
+  "camera": "drift",
+  "image_prompt": "Wide shot of an ancient battlefield in golden dust: Pontic scythed chariots and cavalry charge across a plain toward a wall of Roman legionaries with red shields and gold eagle standards; banners, dust clouds, pale blue sky.",
+  "motion_prompt": "Chariots thunder forward, dust billows, banners whip in the wind; drift."
+ },
+ {
+  "n": 25,
+  "t0": 43.31,
+  "t1": 47.67,
+  "dur": 4.36,
+  "words": "and in one day orders the death of tens of thousands of Romans.",
+  "framing": "INSERT",
+  "set": "throne room",
+  "cast": [
+   "king"
+  ],
+  "acting": "cold",
+  "camera": "punch-in",
+  "image_prompt": "Insert close-up: the king's big hand with a gold signet ring presses the ring into hot red wax on a cream scroll of orders on a desk; candle smoke, red wax glistening.",
+  "motion_prompt": "The ring presses down into the wax and lifts away leaving a seal; punch-in."
+ },
+ {
+  "n": 26,
+  "t0": 47.67,
+  "t1": 48.99,
+  "dur": 1.32,
+  "words": "But Rome keeps coming.",
+  "framing": "WIDE",
+  "set": "hills day",
+  "cast": [
+   "general"
+  ],
+  "acting": "relentless",
+  "camera": "push-in",
+  "image_prompt": "Wide shot of endless Roman legions marching over a hill under gold eagle standards, the short stocky Roman general with a quiff riding at the front, red cloaks, pale sky.",
+  "motion_prompt": "The legions march forward in endless rows, standards bob; push-in."
+ },
+ {
+  "n": 27,
+  "t0": 48.99,
+  "t1": 52.09,
+  "dur": 3.1,
+  "words": "And in the end, his own son turns the army against him.",
+  "framing": "MEDIUM",
+  "set": "army camp night",
+  "cast": [
+   "son"
+  ],
+  "acting": "smug, rallying",
+  "camera": "orbit",
+  "image_prompt": "Medium shot at night: the thin young son Pharnaces stands on a cart raising a sword, smirking, as soldiers with torches cheer and raise spears around him.",
+  "motion_prompt": "He raises the sword, soldiers cheer and pump their spears; orbit."
+ },
+ {
+  "n": 28,
+  "t0": 52.09,
+  "t1": 56.31,
+  "dur": 4.22,
+  "words": "Trapped in his palace, he takes the poison he always keeps near his sword.",
+  "framing": "INSERT",
+  "set": "tower night",
+  "cast": [
+   "king"
+  ],
+  "acting": "-",
+  "camera": "push-in",
+  "image_prompt": "Insert close-up: the king's hands twist open the gold pommel of his sword hilt and pull out a tiny glass vial of dark poison; lamplight sparkle glint.",
+  "motion_prompt": "His fingers unscrew the pommel and draw out the little vial; push-in."
+ },
+ {
+  "n": 29,
+  "t0": 56.31,
+  "t1": 56.97,
+  "dur": 0.65,
+  "words": "Nothing.",
+  "framing": "CU",
+  "set": "tower night",
+  "cast": [
+   "king"
+  ],
+  "acting": "blank, blink",
+  "camera": "push-in",
+  "image_prompt": "Close-up of the king after drinking the vial: totally blank face, a long slow blink, empty vial in his fingers, nothing happening.",
+  "motion_prompt": "He blinks slowly, waits, nothing; a lamp flickers; slow push-in."
+ },
+ {
+  "n": 30,
+  "t0": 56.97,
+  "t1": 60.09,
+  "dur": 3.12,
+  "words": "So he calls his bodyguard and gives one last order.",
+  "framing": "MEDIUM",
+  "set": "tower night",
+  "cast": [
+   "king",
+   "bodyguard"
+  ],
+  "acting": "grief, resolve",
+  "camera": "drift",
+  "image_prompt": "Medium two-shot in the tower chamber: the king, sad but resolved, turns and looks up at his towering Gallic bodyguard with braided blond hair and braided moustache, who stands with a long iron sword; moonlight between them.",
+  "motion_prompt": "The king nods slowly; the bodyguard lowers his head and grips his sword; drift."
+ },
+ {
+  "n": 31,
+  "t0": 60.09,
+  "t1": 61.29,
+  "dur": 1.2,
+  "words": "Use the sword.",
+  "framing": "INSERT",
+  "set": "tower night",
+  "cast": [
+   "bodyguard"
+  ],
+  "acting": "-",
+  "camera": "push-in",
+  "image_prompt": "Insert: the shadow of the huge bodyguard on the stone wall slowly drawing a long sword from its scabbard, lit by an oil lamp. Only the shadow, nothing graphic.",
+  "motion_prompt": "The shadow draws the sword slowly upward; the lamp flame shivers; push-in."
+ },
+ {
+  "n": 32,
+  "t0": 61.29,
+  "t1": 64.88,
+  "dur": 3.59,
+  "words": "He spent his whole life making sure poison could never kill him.",
+  "framing": "WIDE",
+  "set": "tower night",
+  "cast": [],
+  "acting": "still",
+  "camera": "pull back",
+  "image_prompt": "Wide shot of the empty tower chamber at dawn: the white royal diadem ribbon lying on the red couch, a gold cup on its side, moonlight fading through the window over the sea.",
+  "motion_prompt": "Dust drifts in the light, the curtain stirs, the light shifts toward dawn; slow pull back."
+ },
+ {
+  "n": 33,
+  "t0": 64.88,
+  "t1": 66.77,
+  "dur": 1.9,
+  "words": "It worked.",
+  "framing": "INSERT",
+  "set": "tower night",
+  "cast": [],
+  "acting": "-",
+  "camera": "push-in",
+  "image_prompt": "Insert close-up: a tiny glass antidote vial standing upright and unbroken beside the fallen white diadem, catching a sparkle glint of dawn light.",
+  "motion_prompt": "The vial glints once in the light; slow push-in."
+ }
+]
