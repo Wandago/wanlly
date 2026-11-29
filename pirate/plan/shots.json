@@ -1,0 +1,386 @@
+[
+ {
+  "n": 1,
+  "t0": 0.0,
+  "t1": 2.39,
+  "dur": 2.39,
+  "words": "The most feared navy in Asia is",
+  "framing": "WIDE",
+  "set": "sea night",
+  "cast": [],
+  "acting": "-",
+  "camera": "drift",
+  "image_prompt": "Wide shot at night of a vast pirate fleet: hundreds of Chinese junks with glowing red batten sails and red lanterns spread across the cobalt sea to the horizon, a pale moon with halo, moon path on the water.",
+  "motion_prompt": "The fleet sails forward, lanterns sway, waves roll, clouds drift past the moon; slow drift."
+ },
+ {
+  "n": 2,
+  "t0": 2.39,
+  "t1": 3.84,
+  "dur": 1.45,
+  "words": "run by one woman.",
+  "framing": "CU",
+  "set": "junk night",
+  "cast": [
+   "zys"
+  ],
+  "acting": "smug",
+  "camera": "push-in",
+  "image_prompt": "Close-up of Zheng Yi Sao on the deck of her junk at night, wind in her hair, a cool confident smirk, red lanterns and red sails glowing behind her.",
+  "motion_prompt": "Her hair and sash ripple in the wind, she lifts her chin with a confident smirk; push-in."
+ },
+ {
+  "n": 3,
+  "t0": 3.84,
+  "t1": 6.72,
+  "dur": 2.88,
+  "words": "And she is about to walk into her enemy's office,",
+  "framing": "WIDE",
+  "set": "governor hall day",
+  "cast": [
+   "zys"
+  ],
+  "acting": "determined",
+  "camera": "push-in",
+  "image_prompt": "Wide shot by day: Zheng Yi Sao, small, seen from behind, walks alone up wide stone steps toward the huge red-and-gold doors of a Qing government palace in Canton, lines of guards with spears on both sides staring.",
+  "motion_prompt": "She climbs the steps steadily, the guards turn their heads, banners flutter; push-in."
+ },
+ {
+  "n": 4,
+  "t0": 6.72,
+  "t1": 7.62,
+  "dur": 0.89,
+  "words": "unarmed.",
+  "framing": "INSERT",
+  "set": "governor hall day",
+  "cast": [
+   "zys"
+  ],
+  "acting": "-",
+  "camera": "push-in",
+  "image_prompt": "Insert close-up: Zheng Yi Sao's two open empty hands raised palm-up in front of her red jacket, one lit warm, one in cobalt shade, no weapon, a sword lying on the stone steps below.",
+  "motion_prompt": "Her fingers spread open slowly showing empty palms; push-in."
+ },
+ {
+  "n": 5,
+  "t0": 7.62,
+  "t1": 11.21,
+  "dur": 3.59,
+  "words": "It's 1810. Her name is Zheng Yi Sao.",
+  "framing": "MEDIUM",
+  "set": "junk night",
+  "cast": [
+   "zys",
+   "zhang"
+  ],
+  "acting": "calm, proud",
+  "camera": "orbit",
+  "image_prompt": "Medium two-shot on the junk deck at night: Zheng Yi Sao stands with arms folded looking out to sea, her thin young lieutenant Zhang Bao beside her holding a spear, red sails and lanterns behind.",
+  "motion_prompt": "Zhang Bao glances at her admiringly; she turns her head to camera; slow orbit."
+ },
+ {
+  "n": 6,
+  "t0": 11.21,
+  "t1": 12.56,
+  "dur": 1.36,
+  "words": "She starts with nothing.",
+  "framing": "WIDE",
+  "set": "canton harbour",
+  "cast": [
+   "zys_young"
+  ],
+  "acting": "humble",
+  "camera": "drift",
+  "image_prompt": "Wide shot of the crowded Canton harbour by day: a poor young woman in patched cream clothes poles a tiny shabby sampan boat between huge merchant ships, pale blue sky, warm sun, blue-violet shadows.",
+  "motion_prompt": "She pushes the pole and the little boat glides; gulls wheel; drift."
+ },
+ {
+  "n": 7,
+  "t0": 12.56,
+  "t1": 14.34,
+  "dur": 1.78,
+  "words": "Then she marries a pirate king.",
+  "framing": "MEDIUM",
+  "set": "junk night",
+  "cast": [
+   "zys",
+   "zy"
+  ],
+  "acting": "joy",
+  "camera": "push-in",
+  "image_prompt": "Medium shot: a lantern-lit wedding on a pirate junk at night: Zheng Yi Sao in a red wedding jacket beside the huge pirate king Zheng Yi with a red headscarf and giant moustache, both grinning, pirates cheering and firecrackers behind.",
+  "motion_prompt": "The pirate king laughs and raises a cup, firecrackers spark, she smiles; push-in."
+ },
+ {
+  "n": 8,
+  "t0": 14.34,
+  "t1": 15.68,
+  "dur": 1.34,
+  "words": "When he dies at sea,",
+  "framing": "INSERT",
+  "set": "storm sea",
+  "cast": [],
+  "acting": "-",
+  "camera": "drift",
+  "image_prompt": "Insert at night in a violent storm: a red headscarf floating alone on huge dark cobalt waves, lightning flashing, rain streaks.",
+  "motion_prompt": "The red scarf rises and falls on the waves, lightning flashes, rain lashes; drift."
+ },
+ {
+  "n": 9,
+  "t0": 15.68,
+  "t1": 17.96,
+  "dur": 2.28,
+  "words": "his captains expect her to step aside.",
+  "framing": "REACTION",
+  "set": "junk cabin night",
+  "cast": [
+   "captains"
+  ],
+  "acting": "smug, dismissive",
+  "camera": "drift",
+  "image_prompt": "Medium shot in a lantern-lit junk cabin: four rough pirate captains with scars, braids and headscarves sit around a table, smirking and pointing at the door as if dismissing someone.",
+  "motion_prompt": "The captains smirk, one jerks his thumb toward the door, another laughs; drift."
+ },
+ {
+  "n": 10,
+  "t0": 17.96,
+  "t1": 18.75,
+  "dur": 0.79,
+  "words": "She doesn't.",
+  "framing": "CU",
+  "set": "junk cabin night",
+  "cast": [
+   "zys"
+  ],
+  "acting": "anger, fierce",
+  "camera": "punch-in",
+  "image_prompt": "Close-up of Zheng Yi Sao, furious and fierce, slamming her curved sword point-first into the wooden table, brows driven down, lantern light on her face.",
+  "motion_prompt": "She drives the sword into the table with a bang, glaring; punch-in."
+ },
+ {
+  "n": 11,
+  "t0": 18.75,
+  "t1": 21.42,
+  "dur": 2.67,
+  "words": "She takes command of eighteen hundred ships",
+  "framing": "WIDE",
+  "set": "sea day",
+  "cast": [
+   "zys"
+  ],
+  "acting": "commanding",
+  "camera": "drift",
+  "image_prompt": "Wide aerial shot by day: an enormous fleet of red-sailed junks covering the sea in formation, Zheng Yi Sao tiny at the bow of the lead ship pointing forward, pale blue sky, sparkling cobalt sea.",
+  "motion_prompt": "The whole fleet surges forward, sails fill with wind, spray flies; slow drift."
+ },
+ {
+  "n": 12,
+  "t0": 21.42,
+  "t1": 23.55,
+  "dur": 2.13,
+  "words": "and tens of thousands of pirates.",
+  "framing": "MEDIUM",
+  "set": "junk day",
+  "cast": [
+   "pirates"
+  ],
+  "acting": "cheering",
+  "camera": "pan",
+  "image_prompt": "Medium shot: crowds of cheering pirates packed on junk decks raising swords, spears and flags, shouting, red sails behind, sunlight.",
+  "motion_prompt": "The pirates cheer and pump their weapons, flags whip in the wind; pan."
+ },
+ {
+  "n": 13,
+  "t0": 23.55,
+  "t1": 24.72,
+  "dur": 1.16,
+  "words": "Her rules are brutal.",
+  "framing": "CU",
+  "set": "junk day",
+  "cast": [
+   "zys"
+  ],
+  "acting": "stern",
+  "camera": "push-in",
+  "image_prompt": "Close-up of Zheng Yi Sao reading out a long unrolled scroll of laws to her crew, stern and cold, one eyebrow raised, sunlight shaft.",
+  "motion_prompt": "She snaps the scroll open and glares over it; push-in."
+ },
+ {
+  "n": 14,
+  "t0": 24.72,
+  "t1": 26.79,
+  "dur": 2.07,
+  "words": "Disobey her, and you lose your head.",
+  "framing": "REACTION",
+  "set": "junk day",
+  "cast": [
+   "pirates"
+  ],
+  "acting": "fear",
+  "camera": "punch-in",
+  "image_prompt": "Close-up of a nervous scrawny pirate gulping and sweating, eyes wide, the shadow of a raised broad sword falling across his face. Nothing graphic.",
+  "motion_prompt": "He gulps, sweat drops fly, he shrinks back as the shadow falls; punch-in."
+ },
+ {
+  "n": 15,
+  "t0": 26.79,
+  "t1": 28.15,
+  "dur": 1.37,
+  "words": "China's navy hunts her.",
+  "framing": "WIDE",
+  "set": "sea day",
+  "cast": [
+   "admiral"
+  ],
+  "acting": "worried",
+  "camera": "push-in",
+  "image_prompt": "Wide shot of a Qing imperial war fleet with yellow banners and dragon flags sailing toward camera, the short round Qing admiral with a peacock-feather hat at the bow looking worried.",
+  "motion_prompt": "The war junks advance, banners whip, the admiral wipes his brow; push-in."
+ },
+ {
+  "n": 16,
+  "t0": 28.15,
+  "t1": 29.03,
+  "dur": 0.88,
+  "words": "She beats it.",
+  "framing": "MEDIUM",
+  "set": "junk day",
+  "cast": [
+   "zys",
+   "admiral"
+  ],
+  "acting": "triumph",
+  "camera": "drift",
+  "image_prompt": "Medium shot of a sea battle: Zheng Yi Sao on her deck pointing her sword as her cannons fire with clouds of smoke; in the background the Qing admiral's ship flees with a torn sail.",
+  "motion_prompt": "Cannons boom and smoke billows, she points her sword; the enemy ship turns and flees; drift."
+ },
+ {
+  "n": 17,
+  "t0": 29.03,
+  "t1": 30.95,
+  "dur": 1.92,
+  "words": "Britain and Portugal send warships.",
+  "framing": "WIDE",
+  "set": "sea day",
+  "cast": [
+   "british"
+  ],
+  "acting": "confident",
+  "camera": "pan",
+  "image_prompt": "Wide shot: a tall British frigate with white sails and a Portuguese galleon sailing in together over the cobalt sea, the very tall thin British captain in a red coat on deck looking through a telescope.",
+  "motion_prompt": "The warships cut through the waves, flags flap, the captain raises his telescope; pan."
+ },
+ {
+  "n": 18,
+  "t0": 30.95,
+  "t1": 32.07,
+  "dur": 1.12,
+  "words": "They fail too.",
+  "framing": "REACTION",
+  "set": "sea day",
+  "cast": [
+   "british"
+  ],
+  "acting": "shock",
+  "camera": "punch-in",
+  "image_prompt": "Close-up of the tall thin British captain lowering his telescope in shock, jaw dropped, his bicorne hat blown off by a cannon blast, smoke and splashing water behind.",
+  "motion_prompt": "His hat flies off, his jaw drops, water splashes up behind him; punch-in."
+ },
+ {
+  "n": 19,
+  "t0": 32.07,
+  "t1": 33.93,
+  "dur": 1.86,
+  "words": "So the emperor offers a deal.",
+  "framing": "INSERT",
+  "set": "palace day",
+  "cast": [],
+  "acting": "-",
+  "camera": "push-in",
+  "image_prompt": "Insert close-up: an imperial yellow silk scroll unrolling on a red lacquer table, a big red imperial seal stamp beside it, a gold dragon brush rest (no readable writing).",
+  "motion_prompt": "The yellow scroll unrolls and the red seal stamps down; push-in."
+ },
+ {
+  "n": 20,
+  "t0": 33.93,
+  "t1": 37.88,
+  "dur": 3.95,
+  "words": "She walks into the governor's office with no weapons, and negotiates.",
+  "framing": "WIDE",
+  "set": "governor hall day",
+  "cast": [
+   "zys",
+   "governor"
+  ],
+  "acting": "calm, bold",
+  "camera": "push-in",
+  "image_prompt": "Wide shot inside the grand Qing governor's hall: Zheng Yi Sao walks in unarmed and calm across the polished floor, a few women and children following her, startled guards lowering their spears, the old Governor-General rising from his seat at the far end.",
+  "motion_prompt": "She walks calmly forward, the guards hesitate and lower their spears; push-in."
+ },
+ {
+  "n": 21,
+  "t0": 37.88,
+  "t1": 41.42,
+  "dur": 3.55,
+  "words": "Most of her pirates go free. Her captains join the navy.",
+  "framing": "MEDIUM",
+  "set": "governor hall day",
+  "cast": [
+   "zys",
+   "governor",
+   "zhang"
+  ],
+  "acting": "deal",
+  "camera": "orbit",
+  "image_prompt": "Medium shot: Zheng Yi Sao and the old Governor-General with a long white beard sit across a table sipping tea and both pressing seals onto an agreement scroll; Zhang Bao stands behind her in a new Qing naval officer uniform, grinning.",
+  "motion_prompt": "They press the seals down together and nod; Zhang Bao straightens proudly; orbit."
+ },
+ {
+  "n": 22,
+  "t0": 41.42,
+  "t1": 42.64,
+  "dur": 1.22,
+  "words": "She keeps her treasure.",
+  "framing": "INSERT",
+  "set": "treasure room",
+  "cast": [
+   "zys"
+  ],
+  "acting": "smug",
+  "camera": "push-in",
+  "image_prompt": "Insert close-up: open wooden chests overflowing with gold coins, pearls and jade, her hand with gold rings slowly closing a chest lid, warm candlelight, sparkle glints.",
+  "motion_prompt": "Her hand closes the lid on the glittering treasure; push-in."
+ },
+ {
+  "n": 23,
+  "t0": 42.64,
+  "t1": 45.96,
+  "dur": 3.31,
+  "words": "She dies old and rich, running a gambling house.",
+  "framing": "MEDIUM",
+  "set": "gambling house night",
+  "cast": [
+   "zys_old"
+  ],
+  "acting": "smug, joy",
+  "camera": "drift",
+  "image_prompt": "Medium shot inside a lantern-lit Canton gambling house at night: the old silver-haired Zheng Yi Sao in a plum robe sits at the head of a gaming table rolling dice, players around her groaning, piles of coins in front of her.",
+  "motion_prompt": "She rolls the dice with a flick, the players groan, she rakes in the coins; drift."
+ },
+ {
+  "n": 24,
+  "t0": 45.96,
+  "t1": 50.49,
+  "dur": 4.53,
+  "words": "The greatest pirate in history was never caught. She retired.",
+  "framing": "CU",
+  "set": "gambling house night",
+  "cast": [
+   "zys_old"
+  ],
+  "acting": "wink",
+  "camera": "push-in",
+  "image_prompt": "Close-up of the old Zheng Yi Sao puffing a long pipe, blowing a smoke ring, then giving the viewer a slow sly wink, lantern light.",
+  "motion_prompt": "She blows a smoke ring and gives a slow sly wink; slow push-in."
+ }
+]
