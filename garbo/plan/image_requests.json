@@ -1,0 +1,1146 @@
+[
+{
+"index": 1,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. SHOT: Wide establishing shot of a London brick terrace street at night in 1944: one single window glowing warm gold on the second floor with the silhouette of a man at a desk behind it, all other windows dark with blackout. Pale moon with a soft halo, chimney pots with smoke, a gas lamp with a sparkle glint, iron railings in the foreground. Lit surfaces salmon-pink, shadows cobalt. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 2,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Medium close-up: Juan sits at a wooden desk, chest-up, tapping a brass Morse key on a wooden radio transmitter with glowing dials; he smirks slyly with one eyebrow raised. Moonlight shaft from a window on the left falls as a salmon-pink patch on him and the cobalt patterned wallpaper. Desk lamp with a sparkle glint, typewriter soft in the background. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 3,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "34828b75-a87c-49e5-addc-6830837b2a2b",
+"role": "image_references"
+},
+{
+"value": "b78fdc45-b2b9-4f9a-a3a8-39215a317401",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: DICTATOR: caricature WWII dictator, small square black toothbrush moustache, side-parted black hair with a forelock, small hooded eyes, plain cobalt uniform jacket, black tie, plain red armband with NO symbol (see its character reference). GERMAN HANDLER: HUGE man, boulder-shaped jowly head, double chin, gold monocle on a chain, bulb nose, heavy brows, one gold tooth, dark cobalt peaked cap with red band, dark cobalt tunic with gold buttons and red collar tabs, no Nazi symbols (see its character reference). SHOT: Medium shot: the dictator (toothbrush moustache, side-parted black hair, plain cobalt uniform with a plain red armband, no symbols) reads a telegram paper under a gold desk lamp and nods, convinced and pleased. Behind him, soft-focus, the huge handler with the monocle and peaked cap leans in and nods too. Big wall map of Europe, red banners with no symbols, warm lamp shaft on a cool room. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 4,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Medium close-up of Juan turning his head toward the viewer with a knowing sly look, chin up, one eyebrow raised, hands steepled with a gold ring on one finger. London flat at night behind him out of focus: cobalt wallpaper, red blackout curtains, moonlight shaft. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 5,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Wide shot of a dusty Spanish barracks yard in bright day: Juan stands in a far-too-big army uniform, a huge steel helmet slipping down over his eyes, an oversized rifle drooping in his arms, shocked. Behind him real soldiers march in a line. Pale blue sky, warm sunlit wall, blue-violet shadows. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 6,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Medium shot of Juan in shirtsleeves on a sunny Spanish chicken farm, holding a basket of eggs, a white hen perched on his bald head; he blinks calmly. Red wooden coop, olive trees, golden hills, chickens pecking at his feet. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 7,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Close-up of Juan furious, fist raised, brows driven down, nostrils flared, teeth bared, crumpling a newspaper in his other hand (no readable text). Background: sunlit Madrid street out of focus. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 8,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Wide shot of Juan, hat in hand, knocking hopefully on the grand arched wooden door of the British embassy in Madrid: cream stone facade with masonry cracks, wrought-iron balconies, brass plaque with a sparkle glint, gold crown crest over the door, a British flag hanging above. Day: pale blue sky, sunlit facade, blue-violet shadow cut diagonally. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 9,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Medium shot: the embassy door is half open and a thin snooty British clerk with slicked hair and a bowler waves Juan away with a limp hand while Juan recoils in shock, hat flying off. Sunlit doorway. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 10,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+},
+{
+"value": "b78fdc45-b2b9-4f9a-a3a8-39215a317401",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). GERMAN HANDLER: HUGE man, boulder-shaped jowly head, double chin, gold monocle on a chain, bulb nose, heavy brows, one gold tooth, dark cobalt peaked cap with red band, dark cobalt tunic with gold buttons and red collar tabs, no Nazi symbols (see its character reference). SHOT: Wide shot inside a German intelligence office: the huge handler with the monocle and peaked cap sits behind a massive desk examining Juan through his monocle with a smug grin and gold tooth; Juan bows politely with his hat to his chest. Wall map, plain red banners, gold desk lamp shaft on a cool cobalt room. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 11,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "b78fdc45-b2b9-4f9a-a3a8-39215a317401",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: GERMAN HANDLER: HUGE man, boulder-shaped jowly head, double chin, gold monocle on a chain, bulb nose, heavy brows, one gold tooth, dark cobalt peaked cap with red band, dark cobalt tunic with gold buttons and red collar tabs, no Nazi symbols (see its character reference). SHOT: Insert close-up: the handler's enormous hand with a gold ring slams a rubber stamp down onto a small cream travel document and a train ticket on the desk (no readable text), a red ink splash; his grinning face soft-focus behind. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 12,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Close-up of Juan with a sly grin tearing a train ticket in half in front of his face (no readable text). Sunny Lisbon railway platform behind him, out of focus. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 13,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Wide shot of a sunny Lisbon caf\u00e9 with blue-and-white tiled walls: Juan sits at a small marble table reading a tourist guidebook, a tiny coffee cup beside him. Through the big window a yellow tram passes and pastel houses climb the hill. A warm sunlight shaft falls across the floor. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 14,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Top-down insert of the caf\u00e9 table: an unfolded map of Britain, a railway timetable booklet, a black typewriter, a coffee cup, pencils, and Juan's two hands typing fast (padded fingers, short dark nails, gold ring). No readable text. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 15,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+},
+{
+"value": "15b784ad-b384-4346-ac93-2a5ecc0ff4b9",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). IMAGINARY AGENTS: flat cream paper cut-out men with dashed red-ink outlines and simple faces, like paper dolls (see its character reference). SHOT: Medium close-up of Juan grinning with all his teeth as a cream paper cut-out man with a dashed outline pops up from the typewriter beside him like a pop-up book. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 16,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "15b784ad-b384-4346-ac93-2a5ecc0ff4b9",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: IMAGINARY AGENTS: flat cream paper cut-out men with dashed red-ink outlines and simple faces, like paper dolls (see its character reference). JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Wide shot: three cream paper cut-out men with dashed outlines stand in a row on the caf\u00e9 floor \u2014 a waiter with bow tie and tray, a student with round glasses and books, a wild-eyed Welsh fanatic in a flat cap with a beard \u2014 while Juan presents them like a proud showman. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 17,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "91da9bd7-6a5b-44ac-8ff2-ef70bb25562d",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: BRITISH HANDLER: SHORT round man, black bowler hat, round face with blotchy rosy cheeks, huge pale cream walrus moustache, ginger side hair, red-and-gold plaid waistcoat, cobalt tweed jacket, red bow tie (see its character reference). SHOT: Medium shot of the short round British handler in a bowler hat, pale walrus moustache and plaid waistcoat reading an intercepted telegram in shock, papers flying into the air; a secretary behind him gasps. London office with filing cabinets, window with criss-cross tape and a barrage balloon, cool daylight shaft. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 18,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "91da9bd7-6a5b-44ac-8ff2-ef70bb25562d",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: BRITISH HANDLER: SHORT round man, black bowler hat, round face with blotchy rosy cheeks, huge pale cream walrus moustache, ginger side hair, red-and-gold plaid waistcoat, cobalt tweed jacket, red bow tie (see its character reference). SHOT: Close-up of the British handler peering furiously through a big magnifying glass, one eye hugely magnified, moustache bristling, fist on the desk. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 19,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "91da9bd7-6a5b-44ac-8ff2-ef70bb25562d",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: BRITISH HANDLER: SHORT round man, black bowler hat, round face with blotchy rosy cheeks, huge pale cream walrus moustache, ginger side hair, red-and-gold plaid waistcoat, cobalt tweed jacket, red bow tie (see its character reference). JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Medium two-shot in the London office: the short round British handler, beaming, shakes hands vigorously with tall thin Juan, who grins; a desk with a teacup and telephone between them, daylight shaft. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 20,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+},
+{
+"value": "15b784ad-b384-4346-ac93-2a5ecc0ff4b9",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). IMAGINARY AGENTS: flat cream paper cut-out men with dashed red-ink outlines and simple faces, like paper dolls (see its character reference). SHOT: Wide shot of Juan like an orchestra conductor in a dim room, raising a pencil like a baton before rows and rows of cream paper cut-out men with dashed outlines (twenty-seven of them), lit by one warm shaft of light; cobalt shadows. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 21,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+},
+{
+"value": "15b784ad-b384-4346-ac93-2a5ecc0ff4b9",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). IMAGINARY AGENTS: flat cream paper cut-out men with dashed red-ink outlines and simple faces, like paper dolls (see its character reference). SHOT: Close-up of Juan smirking as the paper cut-out men behind him blow away like scraps of paper in a gust of wind. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 22,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "15b784ad-b384-4346-ac93-2a5ecc0ff4b9",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: IMAGINARY AGENTS: flat cream paper cut-out men with dashed red-ink outlines and simple faces, like paper dolls (see its character reference). SHOT: Insert of a rainy cemetery at dusk: a tiny paper cut-out man lies in a small open coffin before a gravestone with flowers (no readable text), a black umbrella beside it, rain streaks, cobalt and lilac dusk sky. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 23,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "b78fdc45-b2b9-4f9a-a3a8-39215a317401",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: GERMAN HANDLER: HUGE man, boulder-shaped jowly head, double chin, gold monocle on a chain, bulb nose, heavy brows, one gold tooth, dark cobalt peaked cap with red band, dark cobalt tunic with gold buttons and red collar tabs, no Nazi symbols (see its character reference). SHOT: Medium shot of the huge German handler in tears, monocle fogged, solemnly counting banknotes into a cream envelope for the widow; lamp light on his jowly face. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 24,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. SHOT: Wide shot of the D-Day landing at dawn: landing craft ramps dropping in the surf, soldiers wading ashore, smoke and explosions on the beach, seagulls, warships on the horizon. Salmon dawn light, cobalt shadows. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 25,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Close-up of Juan at his radio set at night, tapping the Morse key while glancing at a wall clock showing three o'clock, winking at the viewer. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 26,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "b78fdc45-b2b9-4f9a-a3a8-39215a317401",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: GERMAN HANDLER: HUGE man, boulder-shaped jowly head, double chin, gold monocle on a chain, bulb nose, heavy brows, one gold tooth, dark cobalt peaked cap with red band, dark cobalt tunic with gold buttons and red collar tabs, no Nazi symbols (see its character reference). SHOT: Medium shot: a sleepy German radio operator with headphones jolts awake at his radio desk too late, while the huge handler behind him reads the message slip and beams with joy, gold tooth glinting. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 27,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Tight close-up of Juan typing furiously at night, sweat drops flying, eyes narrowed, the typewriter keys a blur, moonlight shaft. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 28,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. SHOT: Insert: a hand-drawn map of the English Channel coast on a war table; a red arrow toward Normandy is crossed out with a big X, and a huge red arrow points to Calais; tin soldiers and toy tanks on the map (no readable text). Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 29,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "34828b75-a87c-49e5-addc-6830837b2a2b",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: DICTATOR: caricature WWII dictator, small square black toothbrush moustache, side-parted black hair with a forelock, small hooded eyes, plain cobalt uniform jacket, black tie, plain red armband with NO symbol (see its character reference). SHOT: Medium shot of the dictator stabbing his finger at Calais on a big map table, angry and certain, while two jowly generals lean back startled. Warm lamp shaft on a cool cobalt room. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 30,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "34828b75-a87c-49e5-addc-6830837b2a2b",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: DICTATOR: caricature WWII dictator, small square black toothbrush moustache, side-parted black hair with a forelock, small hooded eyes, plain cobalt uniform jacket, black tie, plain red armband with NO symbol (see its character reference). SHOT: Close-up of the dictator nodding smugly, arms folded, chin up, utterly convinced. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 31,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. SHOT: Wide shot of an empty beach at Calais at night: a long row of German tanks with bored crews yawning on top, anti-tank hedgehogs and barbed wire, calm sea with a moon path, white chalk cliffs. Moonlit surfaces salmon-pink, shadows cobalt. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 32,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "b78fdc45-b2b9-4f9a-a3a8-39215a317401",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: GERMAN HANDLER: HUGE man, boulder-shaped jowly head, double chin, gold monocle on a chain, bulb nose, heavy brows, one gold tooth, dark cobalt peaked cap with red band, dark cobalt tunic with gold buttons and red collar tabs, no Nazi symbols (see its character reference). SHOT: Insert close-up: the huge handler's hands presenting a black Iron Cross medal with silver edging on a red velvet cushion, sparkle glints; his proud face soft-focus behind. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 33,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "91da9bd7-6a5b-44ac-8ff2-ef70bb25562d",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: BRITISH HANDLER: SHORT round man, black bowler hat, round face with blotchy rosy cheeks, huge pale cream walrus moustache, ginger side hair, red-and-gold plaid waistcoat, cobalt tweed jacket, red bow tie (see its character reference). JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Wide shot of a small London ceremony room with Union flag bunting: the short British handler on tiptoe pins a gold cross-shaped medal with a pink ribbon onto tall Juan's lapel; Juan beams; a few officials clap. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 34,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Medium shot in a rainy cemetery: a grave with flowers (no readable text) while Juan in his trench coat peeks out from behind a tree holding a suitcase, grinning. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 35,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Wide shot of a steamship sailing away across a golden sunset sea toward Venezuela, Juan waving his hat from the stern, seagulls, sun glitter on the water. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 36,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Insert close-up: Juan's two hands (one lit, one in shade) hold up two medals side by side \u2014 a black Iron Cross on a red ribbon and a gold cross-shaped British medal on a pink ribbon \u2014 both with sparkle glints, cobalt background with soft bokeh. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+},
+{
+"index": 37,
+"params": {
+"model": "nano_banana_pro",
+"resolution": "2k",
+"aspect_ratio": "9:16",
+"use_unlim": false,
+"medias": [
+{
+"value": "eabd8497-65aa-4be0-9982-7732aa9abbce",
+"role": "image_references"
+},
+{
+"value": "0d4104e0-db96-4e3a-9005-8a20242d1f5a",
+"role": "image_references"
+},
+{
+"value": "131bad54-b1cf-453c-9519-9c14e60ae8aa",
+"role": "image_references"
+},
+{
+"value": "832ed191-e66f-4cda-bc7c-a5b49d8626d4",
+"role": "image_references"
+},
+{
+"value": "cb1c08df-5f70-41af-80a0-61e7cfc6a141",
+"role": "image_references"
+}
+],
+"prompt": "A frame from the same hand-drawn animated short as the first three reference images: copy their exact rendering - flat cel-animation colour, crisp thin dark-brown ink contours, flat two-tone shading with hard shadow shapes, posterised painterly backgrounds with glowing light shafts and soft depth haze, warm film grain, dense hand-drawn pattern and tick texture on clothing; cobalt and periwinkle blues against salmon-pink light and cream, gold and red accents. Never copy characters from those three images. Caricature cast: big lumpy heads, small crowded features, small hooded eyes with lilac whites and thick lash lines, salmon-pink skin. Characters: JUAN: thin man, absurdly tall egg-shaped shiny bald head, slick black hair only above big ears, small hooded sleepy eyes, long thin nose, THIN BLACK PENCIL MOUSTACHE, stubble dots, cream double-breasted trench coat, cobalt tie (see its character reference). SHOT: Final close-up of Juan wearing both medals on his trench coat, chin up, smug half-smile, then a slow blink; moonlit flat behind out of focus. Vertical 9:16 composition, keep the lower fifth of the frame free of faces. No text, no letters, no captions, no watermark."
+}
+}
+]

@@ -1,0 +1,598 @@
+[
+ {
+  "n": 1,
+  "t0": 0.0,
+  "t1": 1.75,
+  "dur": 1.75,
+  "words": "June 1944. A man in a",
+  "framing": "WIDE",
+  "set": "london street, night",
+  "cast": [],
+  "acting": "-",
+  "camera": "slow push-in to the lit window",
+  "image_prompt": "Wide establishing shot of a London brick terrace street at night in 1944: one single window glowing warm gold on the second floor with the silhouette of a man at a desk behind it, all other windows dark with blackout. Pale moon with a soft halo, chimney pots with smoke, a gas lamp with a sparkle glint, iron railings in the foreground. Lit surfaces salmon-pink, shadows cobalt.",
+  "motion_prompt": "Slow push-in toward the glowing window; chimney smoke drifts, the gas lamp flickers, a cat walks along the wall."
+ },
+ {
+  "n": 2,
+  "t0": 1.75,
+  "t1": 4.57,
+  "dur": 2.82,
+  "words": "London flat is lying to Hitler,",
+  "framing": "CU",
+  "set": "london flat, night",
+  "cast": [
+   "juan"
+  ],
+  "acting": "smug, one brow up",
+  "camera": "push-in",
+  "image_prompt": "Medium close-up: Juan sits at a wooden desk, chest-up, tapping a brass Morse key on a wooden radio transmitter with glowing dials; he smirks slyly with one eyebrow raised. Moonlight shaft from a window on the left falls as a salmon-pink patch on him and the cobalt patterned wallpaper. Desk lamp with a sparkle glint, typewriter soft in the background.",
+  "motion_prompt": "Juan taps the Morse key in quick rhythm, smirks and raises an eyebrow; slow push-in; the radio dial lights flicker."
+ },
+ {
+  "n": 3,
+  "t0": 4.57,
+  "t1": 6.87,
+  "dur": 2.29,
+  "words": "and Hitler believes every word.",
+  "framing": "REACTION",
+  "set": "berlin office, night",
+  "cast": [
+   "dictator",
+   "handler_de"
+  ],
+  "acting": "convinced, nodding",
+  "camera": "drift right",
+  "image_prompt": "Medium shot: the dictator (toothbrush moustache, side-parted black hair, plain cobalt uniform with a plain red armband, no symbols) reads a telegram paper under a gold desk lamp and nods, convinced and pleased. Behind him, soft-focus, the huge handler with the monocle and peaked cap leans in and nods too. Big wall map of Europe, red banners with no symbols, warm lamp shaft on a cool room.",
+  "motion_prompt": "The dictator reads the telegram and nods slowly, satisfied; the handler behind him nods along; slow drift right; lamp light flickers."
+ },
+ {
+  "n": 4,
+  "t0": 6.87,
+  "t1": 9.05,
+  "dur": 2.19,
+  "words": "His name is Juan Pujol.",
+  "framing": "MCU",
+  "set": "london flat, night",
+  "cast": [
+   "juan"
+  ],
+  "acting": "sly, turns to camera",
+  "camera": "slow orbit",
+  "image_prompt": "Medium close-up of Juan turning his head toward the viewer with a knowing sly look, chin up, one eyebrow raised, hands steepled with a gold ring on one finger. London flat at night behind him out of focus: cobalt wallpaper, red blackout curtains, moonlight shaft.",
+  "motion_prompt": "Juan turns to camera, chin lifts, a silent chuckle shakes his shoulders; slow orbit around him."
+ },
+ {
+  "n": 5,
+  "t0": 9.05,
+  "t1": 10.15,
+  "dur": 1.1,
+  "words": "He is not a soldier.",
+  "framing": "WIDE",
+  "set": "spanish barracks yard, day",
+  "cast": [
+   "juan"
+  ],
+  "acting": "shock, helmet slips",
+  "camera": "punch-in",
+  "image_prompt": "Wide shot of a dusty Spanish barracks yard in bright day: Juan stands in a far-too-big army uniform, a huge steel helmet slipping down over his eyes, an oversized rifle drooping in his arms, shocked. Behind him real soldiers march in a line. Pale blue sky, warm sunlit wall, blue-violet shadows.",
+  "motion_prompt": "The helmet slides down over Juan's eyes, the rifle droops, he staggers; soldiers march past behind; punch-in."
+ },
+ {
+  "n": 6,
+  "t0": 10.15,
+  "t1": 11.78,
+  "dur": 1.62,
+  "words": "He trained to raise chickens.",
+  "framing": "MEDIUM",
+  "set": "spanish chicken farm, day",
+  "cast": [
+   "juan"
+  ],
+  "acting": "blink, calm",
+  "camera": "drift up",
+  "image_prompt": "Medium shot of Juan in shirtsleeves on a sunny Spanish chicken farm, holding a basket of eggs, a white hen perched on his bald head; he blinks calmly. Red wooden coop, olive trees, golden hills, chickens pecking at his feet.",
+  "motion_prompt": "The hen shuffles on Juan's head and pecks, Juan blinks slowly; chickens peck around his feet; gentle drift up."
+ },
+ {
+  "n": 7,
+  "t0": 11.78,
+  "t1": 13.12,
+  "dur": 1.35,
+  "words": "He hates the Nazis,",
+  "framing": "CU",
+  "set": "madrid street, day",
+  "cast": [
+   "juan"
+  ],
+  "acting": "anger, fist up",
+  "camera": "push-in",
+  "image_prompt": "Close-up of Juan furious, fist raised, brows driven down, nostrils flared, teeth bared, crumpling a newspaper in his other hand (no readable text). Background: sunlit Madrid street out of focus.",
+  "motion_prompt": "Juan shakes his raised fist, chest heaving, crushes the newspaper; quick push-in."
+ },
+ {
+  "n": 8,
+  "t0": 13.12,
+  "t1": 15.06,
+  "dur": 1.94,
+  "words": "so he offers to spy for the British.",
+  "framing": "WIDE",
+  "set": "madrid street, day",
+  "cast": [
+   "juan"
+  ],
+  "acting": "hopeful",
+  "camera": "drift left",
+  "image_prompt": "Wide shot of Juan, hat in hand, knocking hopefully on the grand arched wooden door of the British embassy in Madrid: cream stone facade with masonry cracks, wrought-iron balconies, brass plaque with a sparkle glint, gold crown crest over the door, a British flag hanging above. Day: pale blue sky, sunlit facade, blue-violet shadow cut diagonally.",
+  "motion_prompt": "Juan knocks on the door, smoothing his trench coat, bouncing on his toes; the flag ripples; slow drift left."
+ },
+ {
+  "n": 9,
+  "t0": 15.06,
+  "t1": 16.18,
+  "dur": 1.12,
+  "words": "They turn him away.",
+  "framing": "REACTION",
+  "set": "madrid street, day",
+  "cast": [
+   "juan",
+   "clerk"
+  ],
+  "acting": "shock",
+  "camera": "punch-in",
+  "image_prompt": "Medium shot: the embassy door is half open and a thin snooty British clerk with slicked hair and a bowler waves Juan away with a limp hand while Juan recoils in shock, hat flying off. Sunlit doorway.",
+  "motion_prompt": "The clerk flicks his hand and slams the door; Juan jerks back in shock, his hat flies off; punch-in."
+ },
+ {
+  "n": 10,
+  "t0": 16.18,
+  "t1": 18.62,
+  "dur": 2.45,
+  "words": "So he offers himself to the Germans instead.",
+  "framing": "WIDE",
+  "set": "german office, night",
+  "cast": [
+   "juan",
+   "handler_de"
+  ],
+  "acting": "smug inspection",
+  "camera": "slow orbit",
+  "image_prompt": "Wide shot inside a German intelligence office: the huge handler with the monocle and peaked cap sits behind a massive desk examining Juan through his monocle with a smug grin and gold tooth; Juan bows politely with his hat to his chest. Wall map, plain red banners, gold desk lamp shaft on a cool cobalt room.",
+  "motion_prompt": "Juan bows; the handler leans forward, monocle glinting, and grins; slow orbit."
+ },
+ {
+  "n": 11,
+  "t0": 18.62,
+  "t1": 20.88,
+  "dur": 2.26,
+  "words": "They say yes, and send him to London.",
+  "framing": "INSERT",
+  "set": "german office, night",
+  "cast": [
+   "handler_de"
+  ],
+  "acting": "stamp",
+  "camera": "punch-in",
+  "image_prompt": "Insert close-up: the handler's enormous hand with a gold ring slams a rubber stamp down onto a small cream travel document and a train ticket on the desk (no readable text), a red ink splash; his grinning face soft-focus behind.",
+  "motion_prompt": "The big hand raises the stamp and slams it down; papers bounce; punch-in on impact."
+ },
+ {
+  "n": 12,
+  "t0": 20.88,
+  "t1": 21.87,
+  "dur": 0.98,
+  "words": "He never goes.",
+  "framing": "CU",
+  "set": "lisbon station, day",
+  "cast": [
+   "juan"
+  ],
+  "acting": "smug chuckle",
+  "camera": "push-in",
+  "image_prompt": "Close-up of Juan with a sly grin tearing a train ticket in half in front of his face (no readable text). Sunny Lisbon railway platform behind him, out of focus.",
+  "motion_prompt": "Juan rips the ticket in two and tosses the pieces, silent chuckle; push-in."
+ },
+ {
+  "n": 13,
+  "t0": 21.87,
+  "t1": 24.55,
+  "dur": 2.69,
+  "words": "He sits in Lisbon with a tourist guide,",
+  "framing": "WIDE",
+  "set": "lisbon cafe, day",
+  "cast": [
+   "juan"
+  ],
+  "acting": "calm reading",
+  "camera": "drift right",
+  "image_prompt": "Wide shot of a sunny Lisbon caf\u00e9 with blue-and-white tiled walls: Juan sits at a small marble table reading a tourist guidebook, a tiny coffee cup beside him. Through the big window a yellow tram passes and pastel houses climb the hill. A warm sunlight shaft falls across the floor.",
+  "motion_prompt": "Juan turns a page of the guidebook and sips coffee; the yellow tram glides past the window; drift right."
+ },
+ {
+  "n": 14,
+  "t0": 24.55,
+  "t1": 27.1,
+  "dur": 2.54,
+  "words": "a map and a train timetable, and makes everything up.",
+  "framing": "INSERT",
+  "set": "lisbon cafe, day",
+  "cast": [
+   "juan"
+  ],
+  "acting": "typing fast",
+  "camera": "top-down drift",
+  "image_prompt": "Top-down insert of the caf\u00e9 table: an unfolded map of Britain, a railway timetable booklet, a black typewriter, a coffee cup, pencils, and Juan's two hands typing fast (padded fingers, short dark nails, gold ring). No readable text.",
+  "motion_prompt": "Fingers hammer the typewriter keys, the carriage slides, the coffee ripples; slow top-down drift."
+ },
+ {
+  "n": 15,
+  "t0": 27.1,
+  "t1": 29.11,
+  "dur": 2.01,
+  "words": "Then he invents agents to help him.",
+  "framing": "MCU",
+  "set": "lisbon cafe, day",
+  "cast": [
+   "juan",
+   "agents"
+  ],
+  "acting": "joy",
+  "camera": "pull back",
+  "image_prompt": "Medium close-up of Juan grinning with all his teeth as a cream paper cut-out man with a dashed outline pops up from the typewriter beside him like a pop-up book.",
+  "motion_prompt": "The paper man springs up out of the typewriter with a bounce; Juan grins and claps; pull back."
+ },
+ {
+  "n": 16,
+  "t0": 29.11,
+  "t1": 31.75,
+  "dur": 2.64,
+  "words": "A waiter. A student. A Welsh fanatic.",
+  "framing": "WIDE",
+  "set": "lisbon cafe, day",
+  "cast": [
+   "agents",
+   "juan"
+  ],
+  "acting": "showman",
+  "camera": "pan",
+  "image_prompt": "Wide shot: three cream paper cut-out men with dashed outlines stand in a row on the caf\u00e9 floor \u2014 a waiter with bow tie and tray, a student with round glasses and books, a wild-eyed Welsh fanatic in a flat cap with a beard \u2014 while Juan presents them like a proud showman.",
+  "motion_prompt": "The three paper men pop up one after another with a springy bounce; Juan sweeps his arm to present them; pan across."
+ },
+ {
+  "n": 17,
+  "t0": 31.75,
+  "t1": 34.18,
+  "dur": 2.43,
+  "words": "The British read his messages and panic.",
+  "framing": "MEDIUM",
+  "set": "mi5 office, day",
+  "cast": [
+   "handler_uk",
+   "secretary"
+  ],
+  "acting": "shock, papers fly",
+  "camera": "push-in",
+  "image_prompt": "Medium shot of the short round British handler in a bowler hat, pale walrus moustache and plaid waistcoat reading an intercepted telegram in shock, papers flying into the air; a secretary behind him gasps. London office with filing cabinets, window with criss-cross tape and a barrage balloon, cool daylight shaft.",
+  "motion_prompt": "He jumps back in shock as papers fly up; the secretary covers her mouth; push-in."
+ },
+ {
+  "n": 18,
+  "t0": 34.18,
+  "t1": 35.51,
+  "dur": 1.33,
+  "words": "Who is this spy?",
+  "framing": "CU",
+  "set": "mi5 office, day",
+  "cast": [
+   "handler_uk"
+  ],
+  "acting": "anger, puzzled",
+  "camera": "punch-in",
+  "image_prompt": "Close-up of the British handler peering furiously through a big magnifying glass, one eye hugely magnified, moustache bristling, fist on the desk.",
+  "motion_prompt": "He bangs his fist on the desk and squints through the magnifying glass; punch-in."
+ },
+ {
+  "n": 19,
+  "t0": 35.51,
+  "t1": 37.5,
+  "dur": 1.99,
+  "words": "When they find him, they hire him.",
+  "framing": "MEDIUM",
+  "set": "mi5 office, day",
+  "cast": [
+   "handler_uk",
+   "juan"
+  ],
+  "acting": "joy, handshake",
+  "camera": "drift",
+  "image_prompt": "Medium two-shot in the London office: the short round British handler, beaming, shakes hands vigorously with tall thin Juan, who grins; a desk with a teacup and telephone between them, daylight shaft.",
+  "motion_prompt": "They pump their handshake up and down, both laughing; slow drift."
+ },
+ {
+  "n": 20,
+  "t0": 37.5,
+  "t1": 39.82,
+  "dur": 2.32,
+  "words": "Now Juan runs twenty-seven agents.",
+  "framing": "WIDE",
+  "set": "dim warehouse, night",
+  "cast": [
+   "juan",
+   "agents"
+  ],
+  "acting": "conductor",
+  "camera": "slow orbit",
+  "image_prompt": "Wide shot of Juan like an orchestra conductor in a dim room, raising a pencil like a baton before rows and rows of cream paper cut-out men with dashed outlines (twenty-seven of them), lit by one warm shaft of light; cobalt shadows.",
+  "motion_prompt": "Juan conducts with his pencil and the paper men sway in rhythm; slow orbit around the room."
+ },
+ {
+  "n": 21,
+  "t0": 39.82,
+  "t1": 41.21,
+  "dur": 1.38,
+  "words": "Not one of them exists.",
+  "framing": "CU",
+  "set": "dim warehouse, night",
+  "cast": [
+   "juan",
+   "agents"
+  ],
+  "acting": "smug",
+  "camera": "pull back",
+  "image_prompt": "Close-up of Juan smirking as the paper cut-out men behind him blow away like scraps of paper in a gust of wind.",
+  "motion_prompt": "A gust blows the paper men away into flying scraps; Juan smirks and brushes his lapel; pull back."
+ },
+ {
+  "n": 22,
+  "t0": 41.21,
+  "t1": 42.97,
+  "dur": 1.77,
+  "words": "When one of them \"dies,\"",
+  "framing": "INSERT",
+  "set": "cemetery, rainy dusk",
+  "cast": [
+   "agents"
+  ],
+  "acting": "grief",
+  "camera": "drift down",
+  "image_prompt": "Insert of a rainy cemetery at dusk: a tiny paper cut-out man lies in a small open coffin before a gravestone with flowers (no readable text), a black umbrella beside it, rain streaks, cobalt and lilac dusk sky.",
+  "motion_prompt": "Rain falls, the umbrella drips, a flower petal drifts; slow drift down."
+ },
+ {
+  "n": 23,
+  "t0": 42.97,
+  "t1": 45.12,
+  "dur": 2.14,
+  "words": "Berlin pays his widow a pension.",
+  "framing": "REACTION",
+  "set": "german office, night",
+  "cast": [
+   "handler_de"
+  ],
+  "acting": "grief, counting money",
+  "camera": "push-in",
+  "image_prompt": "Medium shot of the huge German handler in tears, monocle fogged, solemnly counting banknotes into a cream envelope for the widow; lamp light on his jowly face.",
+  "motion_prompt": "He sniffles, wipes a tear and counts the notes one by one into the envelope; push-in."
+ },
+ {
+  "n": 24,
+  "t0": 45.12,
+  "t1": 46.45,
+  "dur": 1.33,
+  "words": "Then comes D-Day.",
+  "framing": "WIDE",
+  "set": "normandy beach, dawn",
+  "cast": [],
+  "acting": "-",
+  "camera": "whip-pan",
+  "image_prompt": "Wide shot of the D-Day landing at dawn: landing craft ramps dropping in the surf, soldiers wading ashore, smoke and explosions on the beach, seagulls, warships on the horizon. Salmon dawn light, cobalt shadows.",
+  "motion_prompt": "Waves crash, landing-craft ramps drop, smoke billows; whip-pan across the beach."
+ },
+ {
+  "n": 25,
+  "t0": 46.45,
+  "t1": 49.59,
+  "dur": 3.14,
+  "words": "Juan radios Berlin a warning, hours early, on purpose.",
+  "framing": "CU",
+  "set": "london flat, night",
+  "cast": [
+   "juan"
+  ],
+  "acting": "wink",
+  "camera": "push-in",
+  "image_prompt": "Close-up of Juan at his radio set at night, tapping the Morse key while glancing at a wall clock showing three o'clock, winking at the viewer.",
+  "motion_prompt": "Juan taps out the message, glances at the clock, winks; the clock's second hand ticks; push-in."
+ },
+ {
+  "n": 26,
+  "t0": 49.59,
+  "t1": 52.16,
+  "dur": 2.57,
+  "words": "Too late to matter, just in time to look loyal.",
+  "framing": "REACTION",
+  "set": "german office, night",
+  "cast": [
+   "handler_de",
+   "operator"
+  ],
+  "acting": "joy",
+  "camera": "drift",
+  "image_prompt": "Medium shot: a sleepy German radio operator with headphones jolts awake at his radio desk too late, while the huge handler behind him reads the message slip and beams with joy, gold tooth glinting.",
+  "motion_prompt": "The operator jerks awake, headphones askew; the handler reads and bursts into a proud grin; drift."
+ },
+ {
+  "n": 27,
+  "t0": 52.16,
+  "t1": 54.38,
+  "dur": 2.22,
+  "words": "Three days later, he sends the big one.",
+  "framing": "CU",
+  "set": "london flat, night",
+  "cast": [
+   "juan"
+  ],
+  "acting": "intense, sweat",
+  "camera": "punch-in",
+  "image_prompt": "Tight close-up of Juan typing furiously at night, sweat drops flying, eyes narrowed, the typewriter keys a blur, moonlight shaft.",
+  "motion_prompt": "Juan types furiously, sweat drops flick off, the carriage bell rings; punch-in on his hands."
+ },
+ {
+  "n": 28,
+  "t0": 54.38,
+  "t1": 55.79,
+  "dur": 1.4,
+  "words": "Normandy is a trick.",
+  "framing": "INSERT",
+  "set": "map table",
+  "cast": [],
+  "acting": "-",
+  "camera": "push-in",
+  "image_prompt": "Insert: a hand-drawn map of the English Channel coast on a war table; a red arrow toward Normandy is crossed out with a big X, and a huge red arrow points to Calais; tin soldiers and toy tanks on the map (no readable text).",
+  "motion_prompt": "A red pencil slashes an X over Normandy and a big arrow sweeps to Calais; toy tanks slide; push-in."
+ },
+ {
+  "n": 29,
+  "t0": 55.79,
+  "t1": 57.94,
+  "dur": 2.15,
+  "words": "The real army is coming for Calais.",
+  "framing": "MEDIUM",
+  "set": "berlin war room, night",
+  "cast": [
+   "dictator",
+   "generals"
+  ],
+  "acting": "anger, pointing",
+  "camera": "orbit",
+  "image_prompt": "Medium shot of the dictator stabbing his finger at Calais on a big map table, angry and certain, while two jowly generals lean back startled. Warm lamp shaft on a cool cobalt room.",
+  "motion_prompt": "He slams his finger on the map repeatedly; the generals flinch; orbit."
+ },
+ {
+  "n": 30,
+  "t0": 57.94,
+  "t1": 59.17,
+  "dur": 1.23,
+  "words": "Hitler believes him.",
+  "framing": "CU",
+  "set": "berlin war room, night",
+  "cast": [
+   "dictator"
+  ],
+  "acting": "smug, nodding",
+  "camera": "push-in",
+  "image_prompt": "Close-up of the dictator nodding smugly, arms folded, chin up, utterly convinced.",
+  "motion_prompt": "He nods slowly with a smug smile; slow push-in."
+ },
+ {
+  "n": 31,
+  "t0": 59.17,
+  "t1": 62.18,
+  "dur": 3.01,
+  "words": "His tanks wait for weeks, guarding the wrong beach.",
+  "framing": "WIDE",
+  "set": "calais beach, night",
+  "cast": [],
+  "acting": "bored crews",
+  "camera": "drift",
+  "image_prompt": "Wide shot of an empty beach at Calais at night: a long row of German tanks with bored crews yawning on top, anti-tank hedgehogs and barbed wire, calm sea with a moon path, white chalk cliffs. Moonlit surfaces salmon-pink, shadows cobalt.",
+  "motion_prompt": "Waves roll in, a crewman yawns, seagulls drift, a calendar page flutters away; slow drift."
+ },
+ {
+  "n": 32,
+  "t0": 62.18,
+  "t1": 65.82,
+  "dur": 3.64,
+  "words": "In July, Germany awards Juan the Iron Cross.",
+  "framing": "INSERT",
+  "set": "german office, night",
+  "cast": [
+   "handler_de"
+  ],
+  "acting": "presenting",
+  "camera": "push-in",
+  "image_prompt": "Insert close-up: the huge handler's hands presenting a black Iron Cross medal with silver edging on a red velvet cushion, sparkle glints; his proud face soft-focus behind.",
+  "motion_prompt": "The medal rotates on the cushion and glints; push-in."
+ },
+ {
+  "n": 33,
+  "t0": 65.82,
+  "t1": 69.22,
+  "dur": 3.4,
+  "words": "In December, Britain makes him a Member of the British Empire.",
+  "framing": "WIDE",
+  "set": "london ceremony, day",
+  "cast": [
+   "handler_uk",
+   "juan"
+  ],
+  "acting": "joy, pinning medal",
+  "camera": "push-in",
+  "image_prompt": "Wide shot of a small London ceremony room with Union flag bunting: the short British handler on tiptoe pins a gold cross-shaped medal with a pink ribbon onto tall Juan's lapel; Juan beams; a few officials clap.",
+  "motion_prompt": "The handler stretches up on tiptoe to pin the medal; Juan beams; officials clap; push-in."
+ },
+ {
+  "n": 34,
+  "t0": 69.22,
+  "t1": 70.84,
+  "dur": 1.62,
+  "words": "Then he fakes his own death",
+  "framing": "MEDIUM",
+  "set": "cemetery, rainy dusk",
+  "cast": [
+   "juan"
+  ],
+  "acting": "smug, peeking",
+  "camera": "drift",
+  "image_prompt": "Medium shot in a rainy cemetery: a grave with flowers (no readable text) while Juan in his trench coat peeks out from behind a tree holding a suitcase, grinning.",
+  "motion_prompt": "Rain falls; Juan peeks out, grins, then tiptoes away with the suitcase; drift."
+ },
+ {
+  "n": 35,
+  "t0": 70.84,
+  "t1": 72.29,
+  "dur": 1.44,
+  "words": "and disappears to Venezuela.",
+  "framing": "WIDE",
+  "set": "sea at sunset",
+  "cast": [
+   "juan"
+  ],
+  "acting": "waving",
+  "camera": "pull back",
+  "image_prompt": "Wide shot of a steamship sailing away across a golden sunset sea toward Venezuela, Juan waving his hat from the stern, seagulls, sun glitter on the water.",
+  "motion_prompt": "The ship steams away, smoke trailing, Juan waves his hat; pull back."
+ },
+ {
+  "n": 36,
+  "t0": 72.29,
+  "t1": 74.07,
+  "dur": 1.79,
+  "words": "One man. Two medals.",
+  "framing": "INSERT",
+  "set": "neutral",
+  "cast": [
+   "juan"
+  ],
+  "acting": "two medals",
+  "camera": "push-in",
+  "image_prompt": "Insert close-up: Juan's two hands (one lit, one in shade) hold up two medals side by side \u2014 a black Iron Cross on a red ribbon and a gold cross-shaped British medal on a pink ribbon \u2014 both with sparkle glints, cobalt background with soft bokeh.",
+  "motion_prompt": "The medals swing gently and glint; push-in."
+ },
+ {
+  "n": 37,
+  "t0": 74.07,
+  "t1": 76.53,
+  "dur": 2.46,
+  "words": "Both sides of the same war.",
+  "framing": "CU",
+  "set": "london flat, night",
+  "cast": [
+   "juan"
+  ],
+  "acting": "smug, blink",
+  "camera": "slow push-in",
+  "image_prompt": "Final close-up of Juan wearing both medals on his trench coat, chin up, smug half-smile, then a slow blink; moonlit flat behind out of focus.",
+  "motion_prompt": "Juan blinks slowly, lifts his chin and gives a tiny knowing smile; slow push-in."
+ }
+]
