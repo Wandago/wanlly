@@ -1,26 +1,24 @@
-# Strange Ink
+# Inked Tales
 
-**Handle:** @StrangeInk  (backups: @StrangeInkHistory, @StrangeInkStories)
-**Tagline:** True stories too strange to make up.
+**Handle:** @InkedTales  (backups: @InkedTalesTV, @InkedTalesStudio)
+**Tagline:** Stories worth telling, drawn by hand.
 
 ## Channel description (paste into YouTube > Customisation > Basic info)
 
-True stories too strange to make up, drawn like an old hand-inked cartoon.
+Animated short stories, hand-inked and told in about a minute.
 
-Spies who invented armies that never existed. Kings who poisoned themselves on purpose. Con men who sold landmarks they didn't own. Every week we pick one real moment from history that sounds impossible, and tell it in about a minute.
+True events, old legends, forgotten heroes and the occasional "what if". Every week, a new story brought to life in a classic cartoon style.
 
-Every story is researched, and when a detail is disputed or legend, we say so.
+Subscribe for a new tale every week, and tell us in the comments what story we should draw next.
 
-New animated shorts every week. Subscribe, and pick the next story in the comments.
-
-## Short "About" line (for bios elsewhere, under 80 characters)
-True history too strange to make up, animated in one minute.
+## Short bio (under 80 characters)
+Animated short stories, hand-inked and told in about a minute.
 
 ## Keywords / tags
-history, animated history, true stories, history shorts, strange history, spy stories, WWII, weird history, animation, storytelling
+animated stories, animation, storytelling, short stories, cartoon, true stories, legends, history, shorts, animated shorts
 
 ## Other name options
-- Tall Tales, True
-- The Odd Archive
-- Inkwell Histories
-- History, Uncut Ink
+- Tale Studio
+- Animated Tales
+- Story Reel
+- Inkwell Tales
