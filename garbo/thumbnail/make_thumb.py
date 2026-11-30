@@ -34,9 +34,9 @@ def stamp(base,text,font,size,y,top,bot,stroke=10,track=0,maxw=1000):
     # thin inner highlight line
     return base
 def make(small,big,out,big_col=((255,236,140),(232,150,28))):
-    im=darken_top(art)
-    im=stamp(im,small,'/root/.fonts/Oswald-700.ttf',92,40,(255,246,226),(242,214,170),stroke=7,maxw=760)
-    im=stamp(im,big,'/root/.fonts/Anton.ttf',250,120,big_col[0],big_col[1],stroke=11,maxw=1010)
+    im=darken_top(art,0.45)
+    im=stamp(im,small,'/root/.fonts/Oswald-700.ttf',84,215,(255,246,226),(242,214,170),stroke=7,maxw=700)
+    im=stamp(im,big,'/root/.fonts/Anton.ttf',230,290,big_col[0],big_col[1],stroke=11,maxw=820)
     # light film grain + vignette to match the video
     a=np.asarray(im).astype(np.float32)/255
     yy,xx=np.mgrid[0:H,0:W]; r=np.sqrt(((xx-W/2)/(W*.7))**2+((yy-H/2)/(H*.7))**2)
