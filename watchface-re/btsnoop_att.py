@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Extract Bluetooth LE (ATT) traffic from an Android btsnoop_hci.log.
+"""Extract Bluetooth LE (ATT) traffic from an Android btsnoop_hci.log or an Apple .pklg.
 
 Usage:
-    python3 btsnoop_att.py btsnoop_hci.log [out_dir]
+    python3 btsnoop_att.py <btsnoop_hci.log | file.pklg> [out_dir]
 
 Writes to out_dir (default: ./capture_out):
   att.csv            every ATT write / notification: time, direction, opcode, handle, length, hex
@@ -17,24 +17,51 @@ ATT_OPS = {0x12: "write_req", 0x52: "write_cmd", 0x1B: "notify", 0x1D: "indicate
            0x16: "prep_write", 0x0B: "read_rsp", 0x0A: "read_req"}
 
 def records(path):
+    """Yield (timestamp_us, is_rx, acl_bytes) from a btsnoop (Android) or pklg (Apple) file."""
     with open(path, "rb") as f:
-        hdr = f.read(16)
-        if hdr[:8] != b"btsnoop\0":
-            sys.exit("Not a btsnoop file")
-        _ver, link = struct.unpack(">II", hdr[8:16])
-        while True:
-            rh = f.read(24)
-            if len(rh) < 24:
-                return
-            _orig, incl, flags, _drops, ts = struct.unpack(">IIIIq", rh)
-            data = f.read(incl)
-            if link == 1002:            # H4: first byte is the packet type
-                if not data or data[0] != 0x02:
-                    continue            # not ACL data
-                data = data[1:]
-            elif link != 1001:
-                continue
-            yield ts, flags & 1, data   # flags bit0: 0 = phone->watch, 1 = watch->phone
+        raw = f.read()
+    if raw[:8] == b"btsnoop\0":
+        yield from _btsnoop(raw)
+    else:
+        yield from _pklg(raw)
+
+def _btsnoop(raw):
+    _ver, link = struct.unpack(">II", raw[8:16])
+    pos = 16
+    while pos + 24 <= len(raw):
+        _orig, incl, flags, _drops, ts = struct.unpack(">IIIIq", raw[pos:pos + 24])
+        data = raw[pos + 24:pos + 24 + incl]
+        pos += 24 + incl
+        if link == 1002:                # H4: first byte is the packet type
+            if not data or data[0] != 0x02:
+                continue                # not ACL data
+            data = data[1:]
+        elif link != 1001:
+            continue
+        yield ts, flags & 1, data       # flags bit0: 0 = phone->watch, 1 = watch->phone
+
+def _pklg(raw):
+    """Apple PacketLogger (.pklg), as found in an iOS sysdiagnose or saved from PacketLogger.
+    Record: u32 length, u32 secs, u32 usecs, u8 type, data. Byte order varies by file."""
+    def plausible(endian):
+        pos, n = 0, 0
+        while pos + 13 <= len(raw) and n < 50:
+            ln = struct.unpack(endian + "I", raw[pos:pos + 4])[0]
+            if ln < 9 or pos + 4 + ln > len(raw):
+                return False
+            pos, n = pos + 4 + ln, n + 1
+        return n > 0
+    endian = "<" if plausible("<") else ">" if plausible(">") else None
+    if endian is None:
+        sys.exit("Not a btsnoop or pklg file")
+    pos = 0
+    while pos + 13 <= len(raw):
+        ln, secs, usecs = struct.unpack(endian + "III", raw[pos:pos + 12])
+        ptype = raw[pos + 12]
+        data = raw[pos + 13:pos + 4 + ln]
+        pos += 4 + ln
+        if ptype in (0x02, 0x03):       # 0x02 ACL sent (phone->watch), 0x03 ACL received
+            yield secs * 1_000_000 + usecs, ptype == 0x03, data
 
 def att_packets(path):
     """Reassemble ACL fragments into L2CAP frames and yield ATT PDUs."""
